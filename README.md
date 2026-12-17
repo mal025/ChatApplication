@@ -1,5 +1,7 @@
 # ChatApplication
 
+> **Bemærk:** Denne README er en automatisk genereret guide lavet af Claude (AI).
+
 En simpel real-time chat bygget med **ASP.NET Core SignalR**. Projektet består af en server, der håndterer beskeder og grupper, og en konsol-klient, man kan chatte fra.
 
 ## Indhold
